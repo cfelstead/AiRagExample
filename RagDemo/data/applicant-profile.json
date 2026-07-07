@@ -1,0 +1,166 @@
+[
+  {
+    "id": "profile-skill-1",
+    "category": "skill",
+    "title": "Backend Platform Engineering",
+    "content": "Designed scalable backend services using modern object-oriented frameworks, RESTful APIs, background workers, and ORM technologies to support business-critical applications.",
+    "tags": ["backend", "api", "orm", "microservices"],
+    "years": 12,
+    "recencyYears": 0
+  },
+  {
+    "id": "profile-skill-2",
+    "category": "skill",
+    "title": "Frontend Web Development",
+    "content": "Built responsive web applications using component-based UI frameworks, server-rendered pages, and modern JavaScript tooling with accessibility and performance in mind.",
+    "tags": ["frontend", "javascript", "ui", "responsive"],
+    "years": 9,
+    "recencyYears": 1
+  },
+  {
+    "id": "profile-skill-3",
+    "category": "skill",
+    "title": "Machine Learning Solutions",
+    "content": "Developed predictive models and automated data processing workflows using common machine learning libraries, computer vision techniques, and cloud-hosted inference services.",
+    "tags": ["machine-learning", "python", "vision", "automation"],
+    "years": 6,
+    "recencyYears": 0
+  },
+  {
+    "id": "profile-skill-4",
+    "category": "skill",
+    "title": "Cloud Platform Engineering",
+    "content": "Provisioned cloud infrastructure, containerized applications, automated deployments, and event-driven services using infrastructure-as-code and continuous delivery practices.",
+    "tags": ["cloud", "containers", "devops", "iac"],
+    "years": 8,
+    "recencyYears": 0
+  },
+  {
+    "id": "profile-skill-5",
+    "category": "skill",
+    "title": "Data Engineering",
+    "content": "Created reliable ETL pipelines, optimized relational databases, integrated multiple data sources, and supported analytical workloads across structured and semi-structured datasets.",
+    "tags": ["etl", "sql", "data-pipelines", "analytics"],
+    "years": 11,
+    "recencyYears": 1
+  },
+  {
+    "id": "profile-skill-6",
+    "category": "skill",
+    "title": "Distributed Systems",
+    "content": "Implemented resilient distributed services with asynchronous messaging, caching strategies, fault tolerance, and horizontal scalability.",
+    "tags": ["distributed-systems", "messaging", "caching", "scalability"],
+    "years": 10,
+    "recencyYears": 0
+  },
+  {
+    "id": "profile-skill-7",
+    "category": "skill",
+    "title": "API Integration",
+    "content": "Integrated external platforms using REST, GraphQL, webhooks, and event streams while ensuring secure authentication and reliable data synchronization.",
+    "tags": ["rest", "graphql", "integration", "oauth"],
+    "years": 9,
+    "recencyYears": 0
+  },
+  {
+    "id": "profile-skill-8",
+    "category": "skill",
+    "title": "Observability and Monitoring",
+    "content": "Implemented centralized logging, metrics, distributed tracing, and alerting strategies to improve operational visibility and incident response.",
+    "tags": ["logging", "monitoring", "observability", "telemetry"],
+    "years": 7,
+    "recencyYears": 0
+  },
+
+  {
+    "id": "profile-role-1",
+    "category": "role",
+    "title": "Senior Software Engineer",
+    "content": "Delivered end-to-end software solutions spanning architecture, implementation, deployment, and operational support while collaborating with cross-functional teams.",
+    "tags": ["engineering", "full-stack", "delivery", "architecture"],
+    "years": 14,
+    "recencyYears": 0
+  },
+  {
+    "id": "profile-role-2",
+    "category": "role",
+    "title": "Technical Lead",
+    "content": "Led technical decision-making, coordinated delivery across multiple projects, established engineering standards, and supported long-term platform evolution.",
+    "tags": ["leadership", "architecture", "planning", "delivery"],
+    "years": 9,
+    "recencyYears": 0
+  },
+  {
+    "id": "profile-role-3",
+    "category": "role",
+    "title": "Solutions Architect",
+    "content": "Translated business requirements into scalable technical designs, balancing maintainability, security, performance, and operational resilience.",
+    "tags": ["architecture", "design", "systems", "consulting"],
+    "years": 8,
+    "recencyYears": 1
+  },
+  {
+    "id": "profile-role-4",
+    "category": "role",
+    "title": "Platform Engineer",
+    "content": "Maintained shared engineering platforms, standardized deployment processes, and improved developer productivity through automation and reusable tooling.",
+    "tags": ["platform", "automation", "developer-experience", "devops"],
+    "years": 6,
+    "recencyYears": 0
+  },
+
+  {
+    "id": "profile-resp-1",
+    "category": "responsibility",
+    "title": "Automation Engineering",
+    "content": "Designed automated workflows to reduce manual effort, synchronize external systems, and improve operational efficiency through scheduled and event-driven processes.",
+    "tags": ["automation", "workflows", "integration", "productivity"],
+    "years": 7,
+    "recencyYears": 0
+  },
+  {
+    "id": "profile-resp-2",
+    "category": "responsibility",
+    "title": "Performance Optimization",
+    "content": "Identified bottlenecks across applications and infrastructure, optimizing queries, caching, and processing pipelines to improve scalability and responsiveness.",
+    "tags": ["performance", "optimization", "scalability", "profiling"],
+    "years": 10,
+    "recencyYears": 0
+  },
+  {
+    "id": "profile-resp-3",
+    "category": "responsibility",
+    "title": "Technical Mentorship",
+    "content": "Supported engineering teams through code reviews, architecture discussions, documentation, and knowledge sharing to encourage consistent engineering practices.",
+    "tags": ["mentoring", "code-review", "documentation", "teamwork"],
+    "years": 8,
+    "recencyYears": 1
+  },
+  {
+    "id": "profile-resp-4",
+    "category": "responsibility",
+    "title": "System Reliability",
+    "content": "Improved application reliability through health monitoring, automated recovery mechanisms, graceful degradation, and proactive operational maintenance.",
+    "tags": ["reliability", "monitoring", "operations", "availability"],
+    "years": 9,
+    "recencyYears": 0
+  },
+  {
+    "id": "profile-resp-5",
+    "category": "responsibility",
+    "title": "Data Integration",
+    "content": "Connected multiple internal and external data sources, normalized information, and maintained reliable synchronization across heterogeneous systems.",
+    "tags": ["integration", "data", "etl", "pipelines"],
+    "years": 11,
+    "recencyYears": 1
+  },
+  {
+    "id": "profile-resp-6",
+    "category": "responsibility",
+    "title": "Security and Compliance",
+    "content": "Implemented secure authentication, authorization, auditing, and data protection practices aligned with common industry security standards.",
+    "tags": ["security", "authentication", "compliance", "identity"],
+    "years": 6,
+    "recencyYears": 0
+  }
+]

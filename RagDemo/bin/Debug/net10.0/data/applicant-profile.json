@@ -1,0 +1,74 @@
+[
+  {
+    "id": "profile-skill-1",
+    "category": "skill",
+    "title": "Backend Development and APIs",
+    "content": "Designed and delivered REST APIs in ASP.NET Core for high-traffic business workflows. Implemented asynchronous processing, robust validation, and API versioning. Optimized endpoint performance and reduced average response latency by 35 percent through profiling and query tuning.",
+    "tags": ["dotnet", "aspnetcore", "api", "performance"],
+    "years": 7,
+    "recencyYears": 0
+  },
+  {
+    "id": "profile-skill-2",
+    "category": "skill",
+    "title": "Cloud and DevOps",
+    "content": "Built CI/CD pipelines with GitHub Actions and Azure DevOps for build, test, containerization, and deployment gates. Managed Docker-based local and non-production environments and standardized release templates across teams.",
+    "tags": ["devops", "docker", "github-actions", "azure"],
+    "years": 5,
+    "recencyYears": 1
+  },
+  {
+    "id": "profile-skill-3",
+    "category": "skill",
+    "title": "Data and Search",
+    "content": "Implemented search and retrieval features using SQL Server and vector-based indexes. Modeled metadata to improve ranking quality and explainability in retrieval workflows.",
+    "tags": ["sql", "search", "rag", "vector"],
+    "years": 4,
+    "recencyYears": 0
+  },
+  {
+    "id": "profile-role-1",
+    "category": "role",
+    "title": "Senior .NET Engineer",
+    "content": "Led design and delivery of service-oriented .NET applications for enterprise customers. Partnered with product owners to break down requirements into iterative deliverables. Mentored engineers and led code reviews focused on reliability, readability, and operational excellence.",
+    "tags": ["leadership", "dotnet", "architecture", "mentoring"],
+    "years": 3,
+    "recencyYears": 0
+  },
+  {
+    "id": "profile-role-2",
+    "category": "role",
+    "title": "Platform Engineer",
+    "content": "Owned shared platform capabilities including identity integration, telemetry foundations, and deployment automation. Improved developer productivity by maintaining reusable libraries and golden path templates.",
+    "tags": ["platform", "security", "observability", "automation"],
+    "years": 2,
+    "recencyYears": 2
+  },
+  {
+    "id": "profile-resp-1",
+    "category": "responsibility",
+    "title": "System Design and Delivery",
+    "content": "Translated business requirements into technical architecture and implementation plans. Coordinated cross-team dependencies and managed risk through incremental delivery. Produced design docs and operational runbooks for long-term maintainability.",
+    "tags": ["system-design", "delivery", "documentation"],
+    "years": 6,
+    "recencyYears": 0
+  },
+  {
+    "id": "profile-resp-2",
+    "category": "responsibility",
+    "title": "Quality and Reliability",
+    "content": "Introduced testing standards across unit, integration, and contract layers. Established release health dashboards and incident postmortems to drive reliability improvements.",
+    "tags": ["testing", "reliability", "quality"],
+    "years": 5,
+    "recencyYears": 1
+  },
+  {
+    "id": "profile-resp-3",
+    "category": "responsibility",
+    "title": "AI Enablement",
+    "content": "Prototyped retrieval-augmented generation workflows using local LLM inference and vector stores. Evaluated prompt quality, retrieval relevance, and grounding behavior for internal use cases.",
+    "tags": ["ai", "llm", "rag", "qdrant", "ollama"],
+    "years": 2,
+    "recencyYears": 0
+  }
+]
